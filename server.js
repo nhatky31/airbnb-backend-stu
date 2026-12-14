@@ -6,7 +6,7 @@ const cors = require('cors');
 
 const app = express();
 app.use(express.json()); // Để đọc được dữ liệu JSON từ Postman gửi lên
-
+app.disable('etag');
 // Mở CORS cho phép Frontend gọi API và gửi kèm header 'token'
 app.use(cors({
   origin: '*', // Lúc hoàn thiện Frontend deploy xong có thể đổi thành domain thật (vd: 'https://ten-web.vercel.app')
